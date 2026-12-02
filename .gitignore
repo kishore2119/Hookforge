@@ -1,2 +1,4 @@
-HookForge - Build Guide.pdf
-HookForge — Design Document.pdf
+.venv/
+__pycache__/
+*.pyc
+.env
