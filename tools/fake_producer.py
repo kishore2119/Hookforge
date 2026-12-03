@@ -1,4 +1,3 @@
-
 import argparse
 import json
 import os
@@ -71,7 +70,7 @@ def main():
 
     base_url = os.getenv(
         "HOOKFORGE_BASE_URL",
-        "https://127.0.0.1:8000"
+        "http://127.0.0.1:8000"
     )
     with httpx.Client(
         base_url=base_url,
