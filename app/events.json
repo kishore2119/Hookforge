@@ -1,22 +1,18 @@
 [
   {
-    "id": "0578569e-1775-48d2-8494-be9c998ea748",
+    "id": "43a663e6-2768-4507-85c1-86e3d1b6a882",
     "customer_ref": "netflix",
     "event_type": "payment_intent.succeeded",
-    "event_key": "evt-001",
-    "payload": {
-      "payment_intent_id": "pi_demo_001",
-      "amount": 2500
-    }
-  },
-  {
-    "id": "8d321f02-938e-4eb8-a45c-39a0bdfa4490",
-    "customer_ref": "spotify",
-    "event_type": "payment_intent.payment_failed",
     "event_key": "evt-002",
     "payload": {
       "payment_intent_id": "pi_demo_001",
       "amount": 2500
-    }
+    },
+    "destinations": [
+      {
+        "endpoint_id": "a0ee6166-3468-4ab6-9a1e-bb56e2b01547",
+        "url": "https://netflix.example/webhook/event"
+      }
+    ]
   }
 ]

@@ -1,1 +1,4 @@
-{"payment_intent_id": "pi_demo_001", "amount": 2500}
+{
+  "payment_intent_id": "pi_demo_001",
+  "amount": 2500
+}

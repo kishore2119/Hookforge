@@ -1,0 +1,10 @@
+[
+  {
+    "id": "a0ee6166-3468-4ab6-9a1e-bb56e2b01547",
+    "customer_ref": "netflix",
+    "url": "https://netflix.example/webhook/event",
+    "event_types": [
+      "payment_intent.succeeded"
+    ]
+  }
+]
