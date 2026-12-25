@@ -6,8 +6,9 @@ from uuid import uuid4
 from fastapi import FastAPI
 from pydantic import BaseModel, Field, HttpUrl
 
+from app.db.connection import lifespan,get_pool
 
-app = FastAPI()
+app = FastAPI(lifespan=lifespan)
 
 APP_DIR = Path(__file__).resolve().parent
 CONSUMERS_FILE = APP_DIR / "consumers.json"
